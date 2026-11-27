@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Deepali Mishra 👋
 
-<!--
-**deepalimishra23200-design/deepalimishra23200-design** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Third-Year BSc IT Student  
+💻 Aspiring Full Stack Developer  
+🚀 Passionate about building practical applications and learning new technologies.
 
-Here are some ideas to get you started:
+### 💻 Technologies & Skills
+- Java
+- Python
+- JavaScript
+- React
+- Node.js
+- MySQL
+- MongoDB
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌱 Currently Learning
+- Full Stack Development
+- Backend Development
+- Database Management
+
+### 🚀 Projects
+- 💰 Budget Planner
+- 🌱 AnganCare
+- 🏪 VyaparMitra
+- 🧠 Arthnanya – Strategic Intelligence
+
+### 📫 Connect with Me
+- LinkedIn: Coming soon
+
+---
+✨ Always learning, building, and growing.
